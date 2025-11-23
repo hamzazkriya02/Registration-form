@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Computer Jobs Registration</title>
+  <link rel="stylesheet" href="jcstyle.css" />
+</head>
+<body>
+  <section class="form-container">
+    <form action="https://formspree.io/f/your_form_id" method="POST" class="job-form" novalidate>
+      <h2 class="form-title">Computer Jobs Registration Form</h2>
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="fullName">Full Name *</label>
+          <input id="fullName" name="Full_Name" type="text" required>
+        </div>
+
+        <div class="form-group">
+          <label for="fatherName">Father Name *</label>
+          <input id="fatherName" name="Father_Name" type="text" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input id="email" name="Email" type="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input id="phone" name="Phone" type="tel" required>
+        </div>
+
+        <div class="form-group">
+          <label for="cnic">CNIC Number *</label>
+          <input id="cnic" name="CNIC" type="text" required>
+        </div>
+
+        <div class="form-group">
+          <label for="city">City *</label>
+          <input id="city" name="City" type="text" required>
+        </div>
+
+        <div class="form-group">
+          <label for="qualification">Highest Qualification *</label>
+          <input id="qualification" name="Qualification" type="text" required>
+        </div>
+
+        <div class="form-group">
+          <label for="teachingExp">Any Teaching Experience *</label>
+          <select id="teachingExp" name="Teaching_Experience" required>
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+          </select>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="experienceDetails">Experience Details</label>
+          <textarea id="experienceDetails" name="Experience_Details" rows="3" placeholder="Write about your experience..."></textarea>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="course">Which Skills or Fields do you specialize in? *</label>
+          <select id="course" name="Courses" required>
+            <option value="">Select Course</option>
+            <option>Taxation</option>
+            <option>E-Commerce</option>
+            <option>Networking</option>
+            <option>Office Work</option>
+            <option>Freelancing</option>
+            <option>Developers</option>
+            <option>Web Developer</option>
+            <option>Software Developer</option>
+            <option>App Developer</option>
+            <option>Programming</option>
+            <option>IELTS Course</option>
+            <option>Video Editing</option>
+            <option>Graphic Design</option>
+            <option>Basic Computer</option>
+            <option>Cyber Security</option>
+            <option>Photo Retouching</option>
+            <option>Home Architecture</option>
+            <option>Social Media Manager</option>
+            <option>Digital Marketing, ADS</option>
+            <option>Internet Of Things (IoT)</option>
+            <option>Artificial Intelligence</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="cvLink">Upload CV/Resume (Drive/Dropbox link) *</label>
+          <input id="cvLink" name="CV_Link" type="url" placeholder="https://drive.google.com/..." required>
+        </div>
+
+        <!-- Combined single select instead of two separate selects -->
+        <div class="form-group full-width">
+          <label for="preferredLocation">Where You Want to Teach & Attend Job *</label>
+          <select id="preferredLocation" name="Preferred_Location" required>
+            <option value="">Select Option</option>
+            <option>Bahawalpur - Physical</option>
+            <option>Bahawalpur - Online</option>
+            <option>Islamabad - Physical</option>
+            <option>Islamabad - Online</option>
+            <option>Remote (Online Only)</option>
+          </select>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="pictureLink">Upload Your Picture (Drive/Dropbox link) *</label>
+          <input id="pictureLink" name="Picture_Link" type="url" placeholder="https://drive.google.com/..." required>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="heardAbout">How did you hear about us? *</label>
+          <select id="heardAbout" name="Heard_About" required>
+            <option value="">Select Option</option>
+            <option>Facebook</option>
+            <option>Instagram</option>
+            <option>WhatsApp Group</option>
+            <option>Website</option>
+            <option>YouTube</option>
+            <option>Friends & Family</option>
+            <option>Twitter</option>
+            <option>LinkedIn</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Single styled terms checkbox -->
+      <div class="form-group checkbox-group">
+  <label class="terms-label">
+    <input type="checkbox" id="terms" required>
+    I Accept All Terms and Conditions
+  </label>
+</div>
+
+<button type="submit" id="submitBtn" disabled>Submit</button>
+
+  <script>
+  const terms = document.getElementById('terms');
+  const submitBtn = document.getElementById('submitBtn');
+
+  terms.addEventListener('change', () => {
+    if (terms.checked) {
+      submitBtn.disabled = false;
+      submitBtn.classList.add('enabled');
+    } else {
+      submitBtn.disabled = true;
+      submitBtn.classList.remove('enabled');
+    }
+  });
+</script>
+
+ </body>
+</html>
+

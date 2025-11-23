@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Computer Course Registration Form</title>
+  <link rel="stylesheet" href="ccstyles.css" />
+</head>
+<body>
+  <section class="form-container">
+    <form action="https://formspree.io/f/your-form-id" method="POST">
+      <h2>Computer Course Registration Form</h2>
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" name="Name" required>
+        </div>
+
+        <div class="form-group">
+          <label>Phone *</label>
+          <input type="tel" name="Phone" required>
+        </div>
+
+        <div class="form-group">
+          <label>Email *</label>
+          <input type="email" name="Email" required>
+        </div>
+        <div class="form-group">
+          <label>CNIC *</label>
+          <input type="text" name="CNIC" required>
+        </div>
+
+        <div class="form-group">
+          <label>Date of Birth *</label>
+          <input type="date" name="Date_of_Birth" required>
+        </div>
+
+        
+
+        <div class="form-group">
+          <label>Gender *</label>
+          <select name="Gender" required>
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Course *</label>
+          <select name="Course" required>
+            <option value="">Select Course</option>
+            <option>Taxation</option>
+            <option>E-Commerce</option>
+            <option>Networking</option>
+            <option>Office Work</option>
+            <option>Freelancing</option>
+            <option>Development</option>
+            <option>Web Development</option>
+            <option>Software Development</option>
+            <option>App Development</option>
+            <option>Programming</option>
+            <option>IELTS Course</option>
+            <option>Video Editing</option>
+            <option>Graphic Design</option>
+            <option>Basic Computer</option>
+            <option>Cyber Security</option>
+            <option>Photo Retouching</option>
+            <option>Home Architecture</option>
+            <option>Social Media Manager</option>
+            <option>Digital Marketing, ADS</option>
+            <option>Internet Of Things (IoT)</option>
+            <option>Artificial Intelligence</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>City to Attend Classes *</label>
+          <select name="Class_City" required>
+            <option value="">Select City</option>
+            <option>Bahawalpur</option>
+            <option>Islamabad</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Attend Classes *</label>
+          <select name="Attend_Type" required>
+            <option value="">Select Type</option>
+            <option>Online</option>
+            <option>Physical</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Education *</label>
+          <input type="text" name="Education" required>
+        </div>
+
+        <div class="form-group">
+          <label>Guardian Name *</label>
+          <input type="text" name="Guardian_Name" required>
+        </div>
+
+        <div class="form-group">
+          <label>Guardian Phone *</label>
+          <input type="tel" name="Guardian_Phone" required>
+        </div>
+
+        <div class="form-group">
+          <label>Guardian Occupation *</label>
+          <input type="text" name="Guardian_Occupation" required>
+        </div>
+
+        <div class="form-group">
+          <label>Address *</label>
+          <textarea name="Address" rows="2" required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>City *</label>
+          <input type="text" name="City" required>
+        </div>
+
+        <div class="form-group">
+          <label>Country *</label>
+          <input type="text" name="Country" required>
+        </div>
+
+        <div class="form-group">
+          <label>Passport Size Photo Link (Google Drive/Dropbox) *</label>
+          <input type="url" name="Passport_Photo_Link" required>
+        </div>
+
+        <div class="form-group">
+          <label>Registration Fee Screenshot Link (Rs. 300) *</label>
+          <input type="url" name="Fee_Screenshot_Link" required>
+        </div>
+
+        <div class="form-group full-width">
+          <label>How did you hear about us? *</label>
+          <select name="Heard_About" required>
+            <option value="">Select Option</option>
+            <option>Facebook</option>
+            <option>Instagram</option>
+            <option>WhatsApp</option>
+            <option>Website</option>
+            <option>YouTube</option>
+            <option>Event / Seminar</option>
+            <option>Friends & Family</option>
+            <option>Twitter</option>
+            <option>LinkedIn</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+       <div class="form-group full-width checkbox">
+          <label>
+            <input type="checkbox" id="terms">
+            I Accept All Terms and Conditions
+          </label>
+        </div>
+
+        <div class="form-group full-width checkbox">
+          <label>
+            <input type="checkbox" id="data-confirm">
+            I prophesy that all the following data are correct according to my knowledge and I will remain bound to the requirements of this organization if I get admission.
+          </label>
+        </div>
+      </div>
+
+      <button type="submit" class="btn" id="submitBtn" disabled>Register Now</button>
+
+    </form>
+  </section>
+  <script>
+       const terms = document.getElementById('terms');
+    const dataConfirm = document.getElementById('data-confirm');
+    const submitBtn = document.getElementById('submitBtn');
+
+    function checkRequirements() {
+      submitBtn.disabled = !(terms.checked && dataConfirm.checked);
+    }
+
+    terms.addEventListener('change', checkRequirements);
+    dataConfirm.addEventListener('change', checkRequirements);
+  </script>
+</body>
+</html>
+
+
